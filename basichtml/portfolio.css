@@ -1,5 +1,5 @@
 body {
-  font-family: Arimo, sans-serif;
+  font-family: Proxima Nova, sans-serif;
   max-width: 70rem;
   margin-left:50px;
   margin-right: 10px;
@@ -99,7 +99,7 @@ a:active {
 
 {
 .mainimage {
-  float: left;
+  float: top;
   margin-left: auto;
   margin-right: auto;
   margin-top: 30px;
