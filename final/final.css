@@ -92,7 +92,7 @@ h3 {
  iframe {
  	min-width: 50%;
  	float:auto;
- 	align-content:left;
+ 	align-content:center;
  	margin-right: 5%;
  	margin-left: 5%;
  }
