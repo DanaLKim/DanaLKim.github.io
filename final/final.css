@@ -90,18 +90,20 @@ h3 {
  	border: 2px solid hotpink;
  }
  iframe {
+ 	height: 300px;
+	width:400px;
  	min-width: 50%;
  	float:auto;
  	align-content:center;
- 	margin-right: 50%;
- 	margin-left: 50%;
+ 	margin-right: 5%;
+ 	margin-left: 5%;
  }
 img { 
 	height: 300px;
 	width:400px;
 	min-width: 50%;
 	margin-right: 5%;
-	margin-left: 10%;
+	margin-left: 5%;
  }
  .footer { /* This is how you add styles for only the p text within the footer. */
 	background-color: #b8dbd9;
