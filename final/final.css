@@ -91,7 +91,7 @@ h3 {
  }
  iframe {
  	min-width: 50%;
- 	float: right;
+ 	float:auto;
  	align-content:left;
  	margin-right: 5%;
  	margin-left: 5%;
